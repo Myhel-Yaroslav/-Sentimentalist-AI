@@ -1,0 +1,6 @@
+{
+  "name": "Sentimentalist AI",
+  "description": "A text analysis tool that evaluates emotional tone, communication quality, and provides rewriting suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
